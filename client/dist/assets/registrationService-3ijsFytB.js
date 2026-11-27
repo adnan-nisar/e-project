@@ -1,0 +1,1 @@
+import{g as t}from"./index-BJrYWc89.js";const o={registerForExpo:(e,r={})=>t.post(`/registrations/expo/${e}`,r),getMyRegistrations:()=>t.get("/registrations/my"),cancelRegistration:e=>t.delete(`/registrations/${e}`),getAttendeesByExpo:(e,r={})=>{const s=new URLSearchParams(r);return t.get(`/registrations/expo/${e}/attendees?${s.toString()}`)}};export{o as r};
